@@ -327,7 +327,11 @@ export interface UpdateAddressRequest extends Partial<CreateAddressRequest> {
 export interface PaymentMethod {
   id: string;
   brand: string;
+  display_brand: string;
   last4: string;
+  last4digit: string;
+  exp_month: number;
+  exp_year: number;
   expMonth: number;
   expYear: number;
   isDefault: boolean;
